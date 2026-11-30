@@ -6,6 +6,8 @@ Personalised product search re-ranking on the JDsearch dataset, using LightGBM (
 
 **Group 15:** Aditya Vijay Kittur, Darren Chan Jun Rong, Fabian Lim Zi Yang, Lee Jia Sheng Linus, Saanvi Tondak, Wong Yao Feng Gareth
 
+**Aditya's contribution:** co-owned the team's work and worked directly on the LightGBM binary and LambdaRank models (`step3_lightgbm.ipynb`, `step3_lambdarank.ipynb`). The notebooks were committed to this repository by a teammate, so the commit history does not show who wrote what; this is a team project.
+
 ---
 
 ## The task
